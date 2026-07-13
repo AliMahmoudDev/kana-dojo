@@ -370,5 +370,11 @@
   "backgroundColor": "oklch(90.0% 0.020 220.0 / 1)",
   "mainColor": "oklch(60.0% 0.090 215.0 / 1)",
   "secondaryColor": "oklch(70.0% 0.060 200.0 / 1)"
+},
+  {
+  id: 'mountain-onsen',
+  backgroundColor: 'oklch(20.0% 0.018 210.0 / 1)',
+  mainColor: 'oklch(80.0% 0.085 200.0 / 1)',
+  secondaryColor: 'oklch(68.0% 0.105 160.0 / 1)'
 }
 ]
